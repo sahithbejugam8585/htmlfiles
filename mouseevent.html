@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> example foe  mouse events</h1>
+    <button onclick="foo() ">click me</button> &nbsp;&nbsp;
+    <button ondblclick="fun()" > double click me </button> &nbsp;&nbsp;
+    <button onmouseover="over()"> hover me </button>    &nbsp;&nbsp;
+    <button onmouseout="out()"> moveout</button>&nbsp;&nbsp;
+    <button onmouseup="move()" > move mouse</button> &nbsp;&nbsp;
+    <button onmousedown="move()" > move down</button>&nbsp;&nbsp;
+    <script>
+        function foo() {
+            alert (" button clicked !");
+        }
+        function fun() {
+            alert (" button clicked !!");
+        }
+        function over() {
+            alert (" mouse over the button");
+        }
+        function out() {
+            alert (" mouse out the button .");
+        }
+        function move() {
+            alert (" move the mouse");
+        }
+        function move() {
+            alert (" mouse  !down");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example for get ElementByclass</h1>
+    <p class="myParagraph">This is an paragraph with an class</p>
+    <p class="myParagraph">This is an another  paragraph with the same class</p>
+    <script>
+        //get the paragraph.element by its ID.</p>
+        var paragraphs=document.getElementsByClassName("myParagraph");
+
+        paragraphs[0].style.color = "green";
+        paragraphs[1].style.color = "blue";
+    </script>
+</body>
+</html>
